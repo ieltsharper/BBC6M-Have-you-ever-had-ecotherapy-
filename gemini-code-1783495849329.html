@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecotherapy 6 Minute English Quiz</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f8ff;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .quiz-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c7a7b;
+        }
+        .question-block {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .question-text {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        .option-label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        .explanation {
+            display: none;
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 0.95em;
+        }
+        .explanation.correct {
+            display: block;
+            background-color: #def7ec;
+            color: #03543f;
+            border-left: 5px solid #0e9f6e;
+        }
+        .explanation.incorrect {
+            display: block;
+            background-color: #fde8e8;
+            color: #9b1c1c;
+            border-left: 5px solid #f05252;
+        }
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #2c7a7b;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #235f5f;
+        }
+        #results {
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 20px;
+            color: #2c7a7b;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Ecotherapy Quiz (Extended)</h1>
+        <p style="text-align: center;">Based on BBC Learning English: Have you ever had ecotherapy?</p>
+
+        <form id="quizForm">
+            <!-- Question 1 -->
+            <div class="question-block" id="q1-block">
+                <div class="question-text">1. According to the mental health charity Mind, what is "ecotherapy"?</div>
+                <label class="option-label"><input type="radio" name="q1" value="A"> A) A panacea that erases all human pain and grief.</label>
+                <label class="option-label"><input type="radio" name="q1" value="B"> B) A formal type of treatment which involves doing outdoor activities in nature.</label>
+                <label class="option-label"><input type="radio" name="q1" value="C"> C) Taking medication while sitting in a forest.</label>
+                <label class="option-label"><input type="radio" name="q1" value="D"> D) Staying strictly within the urban boundary.</label>
+                <div class="explanation" id="exp-q1"></div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question-block" id="q2-block">
+                <div class="question-text">2. In the context of therapy, what does the word "tonic" mean?</div>
+                <label class="option-label"><input type="radio" name="q2" value="A"> A) A fizzy drink mixed with alcohol.</label>
+                <label class="option-label"><input type="radio" name="q2" value="B"> B) A type of gardening tool.</label>
+                <label class="option-label"><input type="radio" name="q2" value="C"> C) Something that makes you feel happier and healthier.</label>
+                <label class="option-label"><input type="radio" name="q2" value="D"> D) A negative symptom of urban life.</label>
+                <div class="explanation" id="exp-q2"></div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question-block" id="q3-block">
+                <div class="question-text">3. Environmental psychologist Birgitta Gatersleben mentions "biophilia". What is it?</div>
+                <label class="option-label"><input type="radio" name="q3" value="A"> A) An innate positive response people have with life and life-like features.</label>
+                <label class="option-label"><input type="radio" name="q3" value="B"> B) The scientific study of growing garden plants.</label>
+                <label class="option-label"><input type="radio" name="q3" value="C"> C) A clinical term for severe depression.</label>
+                <label class="option-label"><input type="radio" name="q3" value="D"> D) The fear of open green spaces.</label>
+                <div class="explanation" id="exp-q3"></div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question-block" id="q4-block">
+                <div class="question-text">4. What is "horticulture" another name for?</div>
+                <label class="option-label"><input type="radio" name="q4" value="A"> A) Hiking</label>
+                <label class="option-label"><input type="radio" name="q4" value="B"> B) Gardening</label>
+                <label class="option-label"><input type="radio" name="q4" value="C"> C) Tree hugging</label>
+                <label class="option-label"><input type="radio" name="q4" value="D"> D) Outdoor yoga</label>
+                <div class="explanation" id="exp-q4"></div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question-block" id="q5-block">
+                <div class="question-text">5. According to the quiz in the video, how tall is the world's tallest tree (Hyperion)?</div>
+                <label class="option-label"><input type="radio" name="q5" value="A"> A) 65.8 metres</label>
+                <label class="option-label"><input type="radio" name="q5" value="B"> B) 185.8 metres</label>
+                <label class="option-label"><input type="radio" name="q5" value="C"> C) 115.8 metres</label>
+                <label class="option-label"><input type="radio" name="q5" value="D"> D) 215.8 metres</label>
+                <div class="explanation" id="exp-q5"></div>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question-block" id="q6-block">
+                <div class="question-text">6. Psychotherapist Patricia Hasbach says ecotherapy is a powerful tool, but it is not a "panacea". What does "panacea" mean?</div>
+                <label class="option-label"><input type="radio" name="q6" value="A"> A) Something believed to solve everything.</label>
+                <label class="option-label"><input type="radio" name="q6" value="B"> B) A physical outdoor activity.</label>
+                <label class="option-label"><input type="radio" name="q6" value="C"> C) A type of medication for depression.</label>
+                <label class="option-label"><input type="radio" name="q6" value="D"> D) An emotional breakdown.</label>
+                <div class="explanation" id="exp-q6"></div>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question-block" id="q7-block">
+                <div class="question-text">7. What does Patricia Hasbach mean when she says traditional therapy has stopped at the "urban boundary"?</div>
+                <label class="option-label"><input type="radio" name="q7" value="A"> A) Therapy is only permitted within city limits.</label>
+                <label class="option-label"><input type="radio" name="q7" value="B"> B) Cities have too many distractions for therapy to work.</label>
+                <label class="option-label"><input type="radio" name="q7" value="C"> C) Traditional therapy usually takes place indoors in urban environments, rather than out in nature.</label>
+                <label class="option-label"><input type="radio" name="q7" value="D"> D) People living in the countryside do not need therapy.</label>
+                <div class="explanation" id="exp-q7"></div>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question-block" id="q8-block">
+                <div class="question-text">8. According to the research mentioned by Neil, why do our brains relax when we get into nature?</div>
+                <label class="option-label"><input type="radio" name="q8" value="A"> A) Nature releases sleep-inducing chemicals into the air.</label>
+                <label class="option-label"><input type="radio" name="q8" value="B"> B) Our busy brains are usually "on guard", but in nature there is less to be on the lookout for.</label>
+                <label class="option-label"><input type="radio" name="q8" value="C"> C) The increased oxygen levels slow down our heart rate.</label>
+                <label class="option-label"><input type="radio" name="q8" value="D"> D) The sounds of nature act as a hypnotic trigger.</label>
+                <div class="explanation" id="exp-q8"></div>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question-block" id="q9-block">
+                <div class="question-text">9. Which of the following is NOT given as an example of an ecotherapy activity in the video?</div>
+                <label class="option-label"><input type="radio" name="q9" value="A"> A) Doing art in a forest</label>
+                <label class="option-label"><input type="radio" name="q9" value="B"> B) Running on a beach</label>
+                <label class="option-label"><input type="radio" name="q9" value="C"> C) Watching nature documentaries indoors</label>
+                <label class="option-label"><input type="radio" name="q9" value="D"> D) Outdoor yoga</label>
+                <div class="explanation" id="exp-q9"></div>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question-block" id="q10-block">
+                <div class="question-text">10. Georgina defines "innate" as a quality you're born with. How does this apply to biophilia?</div>
+                <label class="option-label"><input type="radio" name="q10" value="A"> A) Most humans are naturally born to connect with nature.</label>
+                <label class="option-label"><input type="radio" name="q10" value="B"> B) People have to spend years learning how to appreciate nature.</label>
+                <label class="option-label"><input type="radio" name="q10" value="C"> C) Only certain people inherit the ability to go outside.</label>
+                <label class="option-label"><input type="radio" name="q10" value="D"> D) Humans naturally want to stay indoors away from predators.</label>
+                <div class="explanation" id="exp-q10"></div>
+            </div>
+
+            <button type="button" class="submit-btn" onclick="checkAnswers()">Submit Answers</button>
+            
+            <div id="results"></div>
+        </form>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            q1: "B",
+            q2: "C",
+            q3: "A",
+            q4: "B",
+            q5: "C",
+            q6: "A",
+            q7: "C",
+            q8: "B",
+            q9: "C",
+            q10: "A"
+        };
+
+        function checkAnswers() {
+            let score = 0;
+            let totalQuestions = Object.keys(correctAnswers).length;
+            const form = document.forms["quizForm"];
+
+            for (let i = 1; i <= totalQuestions; i++) {
+                let questionName = "q" + i;
+                let userAnswer = form[questionName].value;
+                let expDiv = document.getElementById("exp-" + questionName);
+                
+                expDiv.classList.remove("correct", "incorrect");
+
+                if (!userAnswer) {
+                    expDiv.innerHTML = "<strong>You didn't select an answer!</strong> " + getBaseExplanation(i);
+                    expDiv.classList.add("incorrect");
+                } else if (userAnswer === correctAnswers[questionName]) {
+                    score++;
+                    expDiv.innerHTML = "<strong>Correct!</strong> " + getBaseExplanation(i);
+                    expDiv.classList.add("correct");
+                } else {
+                    expDiv.innerHTML = "<strong>Incorrect.</strong> " + getBaseExplanation(i);
+                    expDiv.classList.add("incorrect");
+                }
+            }
+
+            const resultsDiv = document.getElementById("results");
+            resultsDiv.style.display = "block";
+            resultsDiv.innerHTML = `You scored ${score} out of ${totalQuestions}!`;
+            
+            document.querySelector('.submit-btn').disabled = true;
+            document.querySelector('.submit-btn').style.backgroundColor = '#ccc';
+            document.querySelector('.submit-btn').style.cursor = 'not-allowed';
+        }
+
+        function getBaseExplanation(qNumber) {
+            const explanations = {
+                1: "Ecotherapy is described as a treatment involving outdoor activities (like yoga or horticulture) to help improve mental health.",
+                2: "The video clarifies that in a therapeutic context, getting back to nature acts as a 'tonic' because it makes you feel happier and healthier.",
+                3: "Biophilia is described as a passion for, or empathy with, the natural world. It is an innate positive response to living things.",
+                4: "The video defines horticulture as the study or activity of growing garden plants, which translates to gardening.",
+                5: "Neil reveals that the tallest tree, a redwood named Hyperion, is 115.8 metres high.",
+                6: "A panacea is defined in the video as 'something believed to solve everything.' Patricia notes that ecotherapy is a powerful tool, but it won't magically erase all grief.",
+                7: "Patricia suggests that traditional therapy happens indoors (within the urban boundary), whereas ecotherapy goes beyond those limits out into the natural world.",
+                8: "Research suggests our brains are always 'on guard' in busy environments. In nature, there's not as much to be on the lookout for, giving our brains a break.",
+                9: "Ecotherapy involves active connection with nature. Yoga, doing art outdoors, and running on a beach are all mentioned. Watching TV indoors is not.",
+                10: "Because biophilia is 'innate' (a quality you naturally have), it means we are born to connect with nature, and it naturally triggers positive emotions."
+            };
+            return explanations[qNumber];
+        }
+    </script>
+</body>
+</html>
